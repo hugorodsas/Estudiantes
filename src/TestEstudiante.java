@@ -1,5 +1,6 @@
 public class TestEstudiante {
     static void main() {
+        //Usamos los trys-catchs para crear y mostrar a los estudiantes
         try {
             Estudiante estudiante1 = new Estudiante("Alvaro",20,0);
             System.out.println(estudiante1);
